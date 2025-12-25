@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiari Hive Honey</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --honey: #f4b400;
+      --dark-honey: #c49000;
+      --cream: #fff8e1;
+      --dark: #2c2c2c;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      color: var(--dark);
+    }
+
+    .navbar {
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      color: var(--honey) !important;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://images.unsplash.com/photo-1505577058444-a3dab90d4253") center/cover no-repeat;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .btn-honey {
+      background: var(--honey);
+      color: #fff;
+      border: none;
+    }
+
+    .btn-honey:hover {
+      background: var(--dark-honey);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    /* Feature Icons */
+    .feature-icon {
+      font-size: 40px;
+      color: var(--honey);
+    }
+
+    /* Product Cards */
+    .card {
+      border: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Newsletter */
+    .newsletter {
+      background: var(--cream);
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 30px 0;
+    }
+
+    footer a {
+      color: var(--honey);
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">🐝 KiariHive</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li class="nav-item">
+          <a class="btn btn-honey ms-lg-3" href="#shop">Shop Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero text-center">
+  <div class="container">
+    <h1>Pure. Natural. Raw Honey.</h1>
+    <p class="lead mt-3">
+      Harvested from nature’s finest flowers — straight from the hive to your home.
+    </p>
+    <a href="#products" class="btn btn-honey btn-lg mt-4">Explore Our Honey</a>
+  </div>
+</section>
+
+<!-- About / Features -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">Why Choose KiariHive?</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon">🍯</div>
+        <h5 class="mt-3">100% Raw Honey</h5>
+        <p>No additives, no processing — just pure goodness.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon">🌿</div>
+        <h5 class="mt-3">Organic & Natural</h5>
+        <p>Sustainably sourced from trusted local beekeepers.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon">🚚</div>
+        <h5 class="mt-3">Fast Delivery</h5>
+        <p>Delivered fresh to your doorstep nationwide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Our Best Sellers</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38" class="card-img-top" alt="Wildflower Honey">
+          <div class="card-body text-center">
+            <h5>Wildflower Honey</h5>
+            <p class="text-muted">Rich, floral flavor</p>
+            <strong>KES. 1,499.00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62" class="card-img-top" alt="Forest Honey">
+          <div class="card-body text-center">
+            <h5>Forest Honey</h5>
+            <p class="text-muted">Dark & mineral-rich</p>
+            <strong>KES. 1,799.00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1505577058444-a3dab90d4253" class="card-img-top" alt="Acacia Honey">
+          <div class="card-body text-center">
+            <h5>Acacia Honey</h5>
+            <p class="text-muted">Light & smooth taste</p>
+            <strong>KES. 2,499.00</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <div class="p-4 shadow-sm">
+          ⭐⭐⭐⭐⭐  
+          <p class="mt-2">“Best honey I’ve ever tasted. You can feel the quality!”</p>
+          <strong>- Vinnet Gesare</strong>
+        </div>
+      </div>
+      <div class="col-md-6 mb-4">
+        <div class="p-4 shadow-sm">
+          ⭐⭐⭐⭐⭐  
+          <p class="mt-2">“Fast delivery and truly raw honey. Highly recommended.”</p>
+          <strong>- Marion Nyamweya</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter text-center">
+  <div class="container">
+    <h3>Join Our Honey Lovers Club</h3>
+    <p>Get special offers and health tips straight to your inbox.</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form id="newsletterForm">
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Enter your email" required>
+            <button class="btn btn-honey" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p>© 2025 KiariHive Honey. All Rights Reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> · <a href="#">Terms</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script>
+  document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Thank you for subscribing to GoldenHive!");
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
